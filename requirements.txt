@@ -1,0 +1,6 @@
+berserk==0.10.0
+python-chess==1.999
+torch==2.2.2
+numpy
+python-dotenv
+requests
